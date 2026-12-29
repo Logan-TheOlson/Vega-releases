@@ -1,0 +1,26 @@
+Copyright (c) 2026 Logan Olson (Logan-TheOlson). All rights reserved.
+
+# Vega licence
+
+Vega, its source code and its documentation are proprietary.
+
+## What you may do
+
+If you got a copy of Vega from the copyright holder, or from a seller they authorised, you may install and run it on
+devices you own or control. The notes and other files you make with Vega are yours.
+
+## What you may not do
+
+Without the copyright holder's written permission, you may not copy (beyond what running it and keeping a backup needs),
+share, sell, rent, sublicense or publish Vega or its source code, or make new works based on it. You may not reverse
+engineer it, except where the law or a third-party licence gives you that right.
+
+## Third-party parts
+
+Vega contains parts made by others, listed in `THIRD_PARTY_NOTICES.md`. Their licences, and any additional permission
+given there, apply to those parts and take precedence over this licence.
+
+## No warranty
+
+Vega is provided "as is", without warranty of any kind. As far as the law allows, the copyright holder is not liable for
+any loss or damage arising from it, including lost data.
