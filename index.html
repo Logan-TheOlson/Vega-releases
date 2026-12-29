@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vega: notes with the study tools built in</title>
+<meta name="description" content="A desktop notes app with maths, graphs, chemistry, pen ink and planning built in. Your notes stay plain files. Coming soon for Linux and Windows.">
+<meta name="theme-color" content="#0a0f2b">
+<link rel="icon" href="favicon.png">
+<link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="theme.js"></script>
+</head>
+<body>
+<header class="sky">
+  <svg class="stars" aria-hidden="true" preserveAspectRatio="xMidYMin slice" viewBox="0 0 1440 600"><circle cx="926" cy="469" r="1.2" opacity="0.52"/><circle cx="1202" cy="35" r="1.6" opacity="0.54"/><circle cx="1257" cy="404" r="0.7" opacity="0.52"/><circle cx="290" cy="10" r="0.7" opacity="0.61"/><circle cx="811" cy="564" r="1.6" opacity="0.64"/><circle cx="1276" cy="0" r="1.6" opacity="0.29"/><circle cx="73" cy="35" r="0.9" opacity="0.61"/><circle cx="950" cy="89" r="1.6" opacity="0.76"/><circle cx="1063" cy="50" r="1" opacity="0.55"/><circle cx="1356" cy="9" r="1" opacity="0.49"/><circle cx="1128" cy="595" r="0.7" opacity="0.67"/><circle cx="645" cy="374" r="1.6" opacity="0.42"/><circle cx="143" cy="226" r="0.7" opacity="0.49"/><circle cx="595" cy="119" r="0.7" opacity="0.76"/><circle cx="1" cy="43" r="0.7" opacity="0.53"/><circle cx="813" cy="137" r="1.6" opacity="0.63"/><circle cx="1382" cy="64" r="0.7" opacity="0.44"/><circle cx="31" cy="563" r="0.7" opacity="0.33"/><circle cx="206" cy="0" r="1.2" opacity="0.73"/><circle cx="363" cy="313" r="0.9" opacity="0.52"/><circle cx="390" cy="585" r="0.9" opacity="0.50"/><circle cx="785" cy="15" r="1.2" opacity="0.84"/><circle cx="0" cy="64" r="1.6" opacity="0.43"/><circle cx="40" cy="42" r="1.2" opacity="0.85"/><circle cx="1232" cy="282" r="0.7" opacity="0.28"/><circle cx="299" cy="43" r="1" opacity="0.26"/><circle cx="1249" cy="90" r="1" opacity="0.48"/><circle cx="152" cy="10" r="1.6" opacity="0.63"/><circle cx="31" cy="252" r="1" opacity="0.62"/><circle cx="260" cy="558" r="1.2" opacity="0.75"/><circle cx="277" cy="470" r="0.9" opacity="0.63"/><circle cx="636" cy="509" r="1.6" opacity="0.40"/><circle cx="388" cy="26" r="1.6" opacity="0.37"/><circle cx="795" cy="484" r="1.6" opacity="0.30"/><circle cx="97" cy="12" r="0.7" opacity="0.56"/><circle cx="522" cy="52" r="1.2" opacity="0.40"/><circle cx="1221" cy="179" r="1.6" opacity="0.36"/><circle cx="140" cy="17" r="1.2" opacity="0.59"/><circle cx="1261" cy="262" r="1" opacity="0.38"/><circle cx="417" cy="367" r="0.7" opacity="0.41"/><circle cx="912" cy="56" r="0.7" opacity="0.36"/><circle cx="755" cy="204" r="0.9" opacity="0.31"/><circle cx="283" cy="493" r="1" opacity="0.64"/><circle cx="1415" cy="198" r="0.9" opacity="0.60"/><circle cx="36" cy="169" r="1" opacity="0.67"/><circle cx="68" cy="0" r="0.7" opacity="0.54"/><circle cx="637" cy="85" r="0.7" opacity="0.30"/><circle cx="1118" cy="109" r="0.7" opacity="0.79"/><circle cx="265" cy="404" r="1" opacity="0.46"/><circle cx="1403" cy="168" r="0.7" opacity="0.77"/><circle cx="854" cy="544" r="0.7" opacity="0.77"/><circle cx="1173" cy="0" r="1.2" opacity="0.48"/><circle cx="25" cy="258" r="0.7" opacity="0.30"/><circle cx="236" cy="593" r="1.2" opacity="0.69"/><circle cx="795" cy="534" r="1.6" opacity="0.52"/><circle cx="947" cy="444" r="0.7" opacity="0.56"/><circle cx="1053" cy="1" r="1.6" opacity="0.30"/><circle cx="45" cy="49" r="0.7" opacity="0.55"/><circle cx="1258" cy="296" r="1.2" opacity="0.40"/><circle cx="23" cy="109" r="0.9" opacity="0.66"/><circle cx="414" cy="196" r="1" opacity="0.65"/><circle cx="905" cy="183" r="0.9" opacity="0.45"/><circle cx="1363" cy="57" r="1.2" opacity="0.73"/><circle cx="410" cy="483" r="1.2" opacity="0.38"/><circle cx="648" cy="42" r="0.9" opacity="0.55"/><circle cx="83" cy="336" r="1" opacity="0.74"/><circle cx="231" cy="154" r="1" opacity="0.81"/><circle cx="847" cy="117" r="1.6" opacity="0.55"/><circle cx="645" cy="340" r="1.6" opacity="0.52"/><circle cx="152" cy="435" r="1" opacity="0.77"/><circle cx="84" cy="310" r="1" opacity="0.59"/><circle cx="632" cy="287" r="1.6" opacity="0.26"/><circle cx="278" cy="129" r="0.9" opacity="0.26"/><circle cx="545" cy="52" r="0.9" opacity="0.73"/><circle cx="1288" cy="15" r="0.7" opacity="0.63"/><circle cx="1341" cy="280" r="1" opacity="0.83"/><circle cx="1401" cy="38" r="1.2" opacity="0.40"/><circle cx="22" cy="372" r="1.6" opacity="0.68"/><circle cx="366" cy="48" r="1" opacity="0.57"/><circle cx="1065" cy="184" r="0.9" opacity="0.49"/><circle cx="1433" cy="507" r="0.7" opacity="0.50"/><circle cx="794" cy="18" r="1.2" opacity="0.37"/><circle cx="13" cy="114" r="1.6" opacity="0.64"/><circle cx="1029" cy="407" r="1" opacity="0.53"/><circle cx="1333" cy="582" r="0.7" opacity="0.68"/><circle cx="1314" cy="524" r="0.7" opacity="0.38"/><circle cx="799" cy="580" r="1" opacity="0.57"/><circle cx="656" cy="61" r="0.7" opacity="0.46"/><circle cx="169" cy="2" r="1" opacity="0.58"/><circle cx="563" cy="176" r="0.7" opacity="0.38"/><circle cx="131" cy="142" r="0.7" opacity="0.35"/><circle cx="686" cy="316" r="0.9" opacity="0.53"/><circle cx="1057" cy="502" r="1.6" opacity="0.75"/><circle cx="1411" cy="148" r="1.2" opacity="0.60"/><circle cx="1411" cy="9" r="0.9" opacity="0.51"/><circle cx="1144" cy="73" r="1.6" opacity="0.63"/><circle cx="1070" cy="193" r="1.6" opacity="0.40"/><circle cx="1374" cy="116" r="1.6" opacity="0.37"/><circle cx="289" cy="568" r="1.6" opacity="0.41"/><circle cx="1019" cy="39" r="1.6" opacity="0.32"/><circle cx="10" cy="255" r="0.7" opacity="0.57"/><circle cx="90" cy="194" r="1.2" opacity="0.58"/><circle cx="1152" cy="16" r="0.7" opacity="0.66"/><circle cx="134" cy="531" r="1.2" opacity="0.50"/><circle cx="827" cy="64" r="1.2" opacity="0.55"/><circle cx="695" cy="144" r="1.2" opacity="0.56"/><circle cx="222" cy="36" r="1.6" opacity="0.27"/><circle cx="532" cy="18" r="0.7" opacity="0.27"/><circle cx="318" cy="48" r="1" opacity="0.44"/><circle cx="727" cy="54" r="1.2" opacity="0.31"/><circle cx="1192" cy="16" r="1.6" opacity="0.62"/><circle cx="404" cy="328" r="1.2" opacity="0.26"/><circle cx="1296" cy="133" r="1.6" opacity="0.62"/><circle cx="1102" cy="40" r="1.6" opacity="0.63"/><circle cx="1084" cy="44" r="1.6" opacity="0.62"/><circle cx="279" cy="50" r="1" opacity="0.79"/><circle cx="646" cy="254" r="0.9" opacity="0.38"/><circle cx="398" cy="489" r="0.9" opacity="0.78"/><circle cx="271" cy="348" r="1" opacity="0.48"/><circle cx="890" cy="439" r="1.2" opacity="0.58"/><circle cx="258" cy="39" r="0.7" opacity="0.31"/><circle cx="1167" cy="313" r="1" opacity="0.32"/><circle cx="1035" cy="276" r="1" opacity="0.55"/><circle cx="1404" cy="439" r="0.7" opacity="0.54"/><circle cx="49" cy="2" r="1.6" opacity="0.62"/><circle cx="1164" cy="173" r="0.9" opacity="0.36"/><circle cx="417" cy="30" r="0.9" opacity="0.84"/><circle cx="1378" cy="11" r="0.7" opacity="0.33"/><circle cx="1394" cy="161" r="0.7" opacity="0.45"/><circle cx="956" cy="140" r="1" opacity="0.51"/><circle cx="1230" cy="112" r="0.7" opacity="0.76"/><circle cx="371" cy="130" r="1" opacity="0.69"/><circle cx="830" cy="522" r="1.6" opacity="0.35"/><circle cx="1049" cy="403" r="1" opacity="0.79"/><circle cx="1288" cy="539" r="1.6" opacity="0.61"/><circle cx="1032" cy="240" r="1" opacity="0.73"/><circle cx="528" cy="68" r="0.7" opacity="0.70"/><circle cx="327" cy="423" r="1.2" opacity="0.33"/><circle cx="675" cy="482" r="1" opacity="0.71"/><circle cx="371" cy="129" r="0.9" opacity="0.29"/><circle cx="699" cy="78" r="0.7" opacity="0.26"/><circle cx="728" cy="590" r="1.6" opacity="0.28"/><circle cx="559" cy="544" r="1" opacity="0.45"/><circle cx="1351" cy="129" r="0.9" opacity="0.57"/><circle cx="797" cy="193" r="1.2" opacity="0.64"/><circle cx="1436" cy="16" r="1.2" opacity="0.84"/><circle cx="46" cy="15" r="0.7" opacity="0.69"/><circle cx="525" cy="150" r="1.6" opacity="0.28"/><circle cx="400" cy="286" r="0.7" opacity="0.31"/><circle cx="513" cy="67" r="1" opacity="0.58"/></svg>
+  <nav><a class="brand" href="./"><img src="icon.png" alt="" width="34" height="34">Vega</a><div class="end"><span>Linux · Windows</span><button class="theme" type="button" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8"/></svg><span>Light mode</span></button></div></nav>
+  <svg class="vega" viewBox="0 0 80 80" aria-hidden="true"><path d="M40 2C42 27 53 38 78 40C53 42 42 53 40 78C38 53 27 42 2 40C27 38 38 27 40 2Z"/></svg>
+  <div class="hero">
+    <div class="pitch">
+      <h1>For the late study session.</h1>
+      <p>A desktop notes app with maths, graphs, ink and planning built in. Plain files, no account needed.</p>
+      <p class="soon">Coming soon</p>
+      <a class="more" href="#notes">See what’s in it</a>
+    </div>
+    <img class="rise" src="media/note.webp" width="1416" height="1480" alt="Vega showing a physics note with typeset maths, a graph of three trajectories, a checklist and the subject’s tasks">
+  </div>
+</header>
+
+<main>
+<section id="notes" class="notes">
+  <div class="copy">
+    <h2>Work it out where you write it.</h2>
+    <p>Type Markdown and LaTeX and it sets as you go. A few lines in a <code>graph</code> block become a graph in the middle of your note.</p>
+    <p>Underneath, it is an ordinary file in a folder on your computer. Switch views to see it.</p>
+  </div>
+  <div class="switch">
+    <input type="radio" name="view" id="v-app" checked><label for="v-app">In Vega</label>
+    <input type="radio" name="view" id="v-file"><label for="v-file">The file on disk</label>
+    <div class="leaf app"><img src="media/note-page.webp" width="524" height="1090" loading="lazy" alt="The note as Vega shows it: typeset equations, a graph and a checklist"></div>
+    <div class="leaf file" tabindex="0" role="region" aria-label="The same note as a Markdown file"><p class="path">Physics/notes/Projectile range.md</p><pre>---
+title: &quot;Projectile range&quot;
+updated: 1798180341099
+---
+Launch speed $v$ at angle $\theta$ on level ground. Time in the air is $t = \dfrac{2v\sin\theta}{g}$, so the range is
+
+$$R = \frac{v^2 \sin 2\theta}{g}$$
+
+The range is **largest at 45°**, and angles either side of it land in the same place.
+
+```graph
+% view x=-2..44 y=-3..24 h=300 pane=hidden labels=hidden
+y = 0.577x - 0.0163x^2 % blue
+y = x - 0.0245x^2 % orange
+y = 1.732x - 0.049x^2 % purple
+```
+
+- [x] Derive the time of flight
+- [ ] Try the problem with a raised launch point
+</pre></div>
+  </div>
+</section>
+
+<section class="blocks">
+  <h2>Blocks inside your notes.</h2>
+  <article>
+    <header><h3>Graph</h3><p>Type equations and watch them draw, right in your note. Add sliders, shade an integral or fit a curve to your data.</p></header>
+    <figure><img src="media/block-graph.webp" width="1330" height="546" loading="lazy" alt="A graph block: equations with a slider beside a curve, its tangent line and a shaded integral"></figure>
+  </article>
+  <article>
+    <header><h3>Chemistry drawing</h3><p>Textbook structures and reactions, right in your notes.</p></header>
+    <figure><img src="media/block-chem.webp" width="1330" height="456" loading="lazy" alt="A chemistry drawing of the reaction that makes aspirin, from salicylic acid and acetic anhydride"></figure>
+  </article>
+  <article>
+    <header><h3>Sketch</h3><p>Draw freehand with pen or touch.</p></header>
+    <figure><img src="media/block-sketch.webp" width="1330" height="460" loading="lazy" alt="A sketch of the forces on a block resting on a slope"></figure>
+  </article>
+</section>
+
+<section class="plan">
+  <div class="copy">
+    <h2>Your week, next to your notes.</h2>
+    <p>Tasks and dates live with their subject. Today shows what is on and what is due; the calendar shows the month, the week or three days.</p>
+  </div>
+  <div class="shots">
+    <figure class="frame"><img src="media/today.webp" width="2000" height="653" loading="lazy" alt="Vega’s Today page with a timeline, tasks due today and what is coming up"></figure>
+    <figure class="frame"><img src="media/calendar.webp" width="2000" height="1222" loading="lazy" alt="Vega’s month calendar with classes and tasks coloured by subject"></figure>
+  </div>
+</section>
+
+<section class="tools">
+  <h2>Build your Vega, one use-case at a time.</h2>
+  <dl>
+    <div><dt>Maths</dt><dd>Typeset inline or on its own line as you type.</dd></div>
+    <div><dt>Graphs</dt><dd>Functions, shapes and data, with sliders and curve fitting.</dd></div>
+    <div><dt>Chemistry</dt><dd>Chemistry drawings inside your notes.</dd></div>
+    <div><dt>Pen ink</dt><dd>Highlight, underline and sketch by pen or touch. Marks follow the text.</dd></div>
+    <div><dt>PDFs and slides</dt><dd>Put their pages into a note.</dd></div>
+    <div><dt>Your own cloud</dt><dd>Sync through OneDrive, Google Drive, Dropbox or WebDAV, in your storage.</dd></div>
+  </dl>
+</section>
+</main>
+
+<footer class="night">
+  <svg class="stars" aria-hidden="true" preserveAspectRatio="xMidYMin slice" viewBox="0 0 1440 600"><circle cx="1040" cy="134" r="1.6" opacity="0.59"/><circle cx="204" cy="279" r="0.7" opacity="0.58"/><circle cx="1368" cy="375" r="0.7" opacity="0.48"/><circle cx="327" cy="118" r="0.9" opacity="0.76"/><circle cx="1109" cy="259" r="0.7" opacity="0.51"/><circle cx="1012" cy="137" r="1.6" opacity="0.49"/><circle cx="639" cy="108" r="1" opacity="0.54"/><circle cx="552" cy="224" r="1" opacity="0.65"/><circle cx="606" cy="1" r="0.9" opacity="0.60"/><circle cx="1296" cy="25" r="1.2" opacity="0.28"/><circle cx="645" cy="366" r="0.7" opacity="0.60"/><circle cx="653" cy="7" r="0.9" opacity="0.51"/><circle cx="978" cy="57" r="0.9" opacity="0.28"/><circle cx="201" cy="537" r="1.2" opacity="0.34"/><circle cx="502" cy="254" r="0.7" opacity="0.28"/><circle cx="854" cy="157" r="0.9" opacity="0.77"/><circle cx="730" cy="202" r="0.7" opacity="0.47"/><circle cx="286" cy="302" r="1.2" opacity="0.61"/><circle cx="1309" cy="239" r="1.2" opacity="0.47"/><circle cx="1087" cy="423" r="0.9" opacity="0.82"/><circle cx="263" cy="52" r="0.7" opacity="0.55"/><circle cx="632" cy="396" r="1.6" opacity="0.76"/><circle cx="562" cy="65" r="1.6" opacity="0.67"/><circle cx="389" cy="275" r="0.9" opacity="0.36"/><circle cx="509" cy="186" r="0.9" opacity="0.78"/><circle cx="80" cy="272" r="0.7" opacity="0.41"/><circle cx="870" cy="1" r="0.7" opacity="0.31"/><circle cx="1109" cy="68" r="0.7" opacity="0.80"/><circle cx="329" cy="217" r="1" opacity="0.54"/><circle cx="725" cy="42" r="1" opacity="0.55"/><circle cx="273" cy="444" r="0.7" opacity="0.73"/><circle cx="916" cy="418" r="1.6" opacity="0.75"/><circle cx="436" cy="151" r="1" opacity="0.48"/><circle cx="308" cy="110" r="1.6" opacity="0.45"/><circle cx="1123" cy="375" r="0.9" opacity="0.51"/><circle cx="756" cy="238" r="1.2" opacity="0.78"/><circle cx="160" cy="212" r="1.2" opacity="0.59"/><circle cx="992" cy="424" r="1.2" opacity="0.43"/><circle cx="19" cy="7" r="0.9" opacity="0.80"/><circle cx="1236" cy="8" r="1" opacity="0.55"/><circle cx="1421" cy="90" r="0.9" opacity="0.38"/><circle cx="1346" cy="348" r="1" opacity="0.79"/><circle cx="660" cy="334" r="1.6" opacity="0.61"/><circle cx="1407" cy="514" r="1.2" opacity="0.57"/><circle cx="624" cy="159" r="0.9" opacity="0.49"/><circle cx="1057" cy="56" r="1" opacity="0.75"/><circle cx="49" cy="107" r="1.2" opacity="0.60"/><circle cx="399" cy="358" r="1" opacity="0.73"/><circle cx="1107" cy="25" r="1.6" opacity="0.59"/><circle cx="361" cy="9" r="1.2" opacity="0.78"/><circle cx="576" cy="420" r="0.9" opacity="0.56"/><circle cx="1114" cy="26" r="1" opacity="0.83"/><circle cx="1333" cy="447" r="1.2" opacity="0.29"/><circle cx="1119" cy="79" r="1.6" opacity="0.30"/><circle cx="167" cy="66" r="0.7" opacity="0.79"/><circle cx="173" cy="1" r="0.9" opacity="0.31"/><circle cx="1329" cy="138" r="0.9" opacity="0.54"/><circle cx="1068" cy="94" r="1.2" opacity="0.49"/><circle cx="691" cy="416" r="1" opacity="0.65"/><circle cx="1011" cy="177" r="0.7" opacity="0.67"/><circle cx="94" cy="132" r="1" opacity="0.76"/><circle cx="774" cy="440" r="1.2" opacity="0.82"/><circle cx="1311" cy="1" r="1" opacity="0.68"/><circle cx="225" cy="138" r="1.2" opacity="0.80"/><circle cx="503" cy="360" r="1.2" opacity="0.66"/><circle cx="657" cy="40" r="1.2" opacity="0.57"/><circle cx="561" cy="569" r="0.7" opacity="0.53"/><circle cx="235" cy="79" r="0.9" opacity="0.72"/><circle cx="367" cy="513" r="1.2" opacity="0.26"/><circle cx="985" cy="510" r="0.7" opacity="0.44"/></svg>
+  <svg class="mark" viewBox="0 0 80 80" aria-hidden="true"><path d="M40 2C42 27 53 38 78 40C53 42 42 53 40 78C38 53 27 42 2 40C27 38 38 27 40 2Z"/></svg>
+  <h2>Coming soon for Linux and Windows.</h2>
+  <p class="links"><a href="privacy.html">Privacy</a><span>© 2026 Logan-TheOlson. All rights reserved.</span></p>
+</footer>
+</body>
+</html>
